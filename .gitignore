@@ -1,0 +1,68 @@
+# Raw datasets and generated signature caches
+asset_data/
+data/
+/signature_cache_*/
+*.partial
+
+# Local working documents, agent rules, and presentation drafts
+docs/
+AGENTS.md
+
+# Experiment outputs: keep only curated summary docs, tables, and figures
+/results/*
+!/results/EXPERIMENTS_RESULTS.md
+!/results/final_exp/
+/results/final_exp/*
+!/results/final_exp/README.md
+!/results/final_exp/tables/
+!/results/final_exp/figures/
+!/results/course_exp/
+/results/course_exp/*
+!/results/course_exp/tables/
+
+result/
+results_*/
+output/
+outputs/
+checkpoints/
+logs/
+runs/
+wandb/
+lightning_logs/
+
+# Test and lint caches
+/tests/
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.mypy_cache/
+.ruff_cache/
+
+# Python / uv environments and bytecode caches
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+.env/
+.uv/
+.uv-cache/
+uv-cache/
+uv.lock
+uv.toml
+.python-version
+*.egg-info/
+build/
+dist/
+
+# Local secrets and OS/editor files
+.env
+.env.*
+!.env.example
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo

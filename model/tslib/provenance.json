@@ -1,0 +1,102 @@
+{
+  "tslib": {
+    "url": "https://github.com/thuml/Time-Series-Library",
+    "commit": "4e938a1767106324dd753b2a44832bf870a0252e",
+    "changes": "absolute import paths only",
+    "files": [
+      {
+        "file": "models/Autoformer.py",
+        "upstream_sha256": "e7d31b5071e4412bcece030f343450d2ca93932988ee912b95058d9955473810",
+        "local_sha256": "19df0a0dd9aa6a33690c91f20d4f147de363c34d7169e798bfda383a33cdf126"
+      },
+      {
+        "file": "models/DLinear.py",
+        "upstream_sha256": "e03acaf97e70c85ea6bda6776b3a62550f84470afa7bc53dffccb6121626e7eb",
+        "local_sha256": "78f0e5abb16f84b50cb1f46cf1dad5493f61177446bc4b44614fba023274b004"
+      },
+      {
+        "file": "models/FEDformer.py",
+        "upstream_sha256": "2d9051784362cf848f061cfec9038aff8ec2bb3047abdffe47f0ad0abdf88e62",
+        "local_sha256": "586630f7f18c543b7e3daf3c370a4a95477f84ccacbc4b13beec1e6af8ed4d9d"
+      },
+      {
+        "file": "models/PatchTST.py",
+        "upstream_sha256": "29835d4fedddd3cbee26cc60d6a54c04513f5a9ca32e4a0d08de2c9e059084e5",
+        "local_sha256": "dd499cf414574a83cbc35f5b410daaccfbb4695b2bf4574ff4220666ca54ada6"
+      },
+      {
+        "file": "models/iTransformer.py",
+        "upstream_sha256": "7fdc721d041b0f8f63be8fa794ecd68422fd958c7c8d449026320fd9f368788e",
+        "local_sha256": "706eeb88b1f3312446e82893f1f2a77fe2a245a1d158b74f865be428c108d183"
+      },
+      {
+        "file": "models/Nonstationary_Transformer.py",
+        "upstream_sha256": "8c12c8bddbfe7414a87efee19f019079e62e9ad7cc4e7627cb25d2886ae60c33",
+        "local_sha256": "bf63612957755626007fd9c89b59395d267c33f1e957fd891871429c8ae55889"
+      },
+      {
+        "file": "models/TimesNet.py",
+        "upstream_sha256": "f64c4bed1fd7347090044a0163bd4209c9f9ec1c1b19ceff47842df36b64bba7",
+        "local_sha256": "156c73d4a655d5199de8bdafb7421f0250335a7008285d5c8fc42c686f195e2f"
+      },
+      {
+        "file": "layers/Embed.py",
+        "upstream_sha256": "17e7c3577324c41a0da427a199c955b782fde905aabb1f7cbc3c4e15ebd4ae35",
+        "local_sha256": "17e7c3577324c41a0da427a199c955b782fde905aabb1f7cbc3c4e15ebd4ae35"
+      },
+      {
+        "file": "layers/AutoCorrelation.py",
+        "upstream_sha256": "354b44e54bdd39380c9f5c2bfaaf3b967fdbe80dc7998741dbfdfa5d521a040c",
+        "local_sha256": "354b44e54bdd39380c9f5c2bfaaf3b967fdbe80dc7998741dbfdfa5d521a040c"
+      },
+      {
+        "file": "layers/Autoformer_EncDec.py",
+        "upstream_sha256": "48745b4bb647355e9845792a855df9c59fd7df7fcc664c765351fec390c4073e",
+        "local_sha256": "48745b4bb647355e9845792a855df9c59fd7df7fcc664c765351fec390c4073e"
+      },
+      {
+        "file": "layers/Transformer_EncDec.py",
+        "upstream_sha256": "7b26f4459735c341f161011f6bc24b9deb8ecc3bcf61e4f15431998272a44fb4",
+        "local_sha256": "7b26f4459735c341f161011f6bc24b9deb8ecc3bcf61e4f15431998272a44fb4"
+      },
+      {
+        "file": "layers/SelfAttention_Family.py",
+        "upstream_sha256": "6f6592aed0753e342fc04c01db70528c2eb191eeb067cd5fd4c8d348fddcb794",
+        "local_sha256": "ef12afb1147d2729da7163760dcae32c8f94831dde987f2fb85aac7645fb7e73"
+      },
+      {
+        "file": "layers/FourierCorrelation.py",
+        "upstream_sha256": "cea1095b3a94764f240e6ac67280d6ea7fac9f5ef54de137cd1f5e5adab1305f",
+        "local_sha256": "cea1095b3a94764f240e6ac67280d6ea7fac9f5ef54de137cd1f5e5adab1305f"
+      },
+      {
+        "file": "layers/MultiWaveletCorrelation.py",
+        "upstream_sha256": "cf0b8faf45a1b7fab4a3c1c521623c0762e2f9d7375b20ba9a9acd2142747342",
+        "local_sha256": "cf0b8faf45a1b7fab4a3c1c521623c0762e2f9d7375b20ba9a9acd2142747342"
+      },
+      {
+        "file": "layers/Conv_Blocks.py",
+        "upstream_sha256": "16d9f2d9e4fa094dc357901e32beecda9839709bcca02625e6447186933ce4e1",
+        "local_sha256": "16d9f2d9e4fa094dc357901e32beecda9839709bcca02625e6447186933ce4e1"
+      },
+      {
+        "file": "utils/masking.py",
+        "upstream_sha256": "02f453e52cfaec65e34132923add80e7132f188706680fa86d7bd884976e09ef",
+        "local_sha256": "02f453e52cfaec65e34132923add80e7132f188706680fa86d7bd884976e09ef"
+      },
+      {
+        "file": "LICENSE",
+        "upstream_sha256": "8a6caa178ea3f33ebff5d7bb5558628cf5b423305dc30d3630f86564c7db94a2",
+        "local_sha256": "8a6caa178ea3f33ebff5d7bb5558628cf5b423305dc30d3630f86564c7db94a2"
+      }
+    ]
+  },
+  "rformer": {
+    "url": "https://github.com/AlvaroArroyo/RFormer",
+    "commit": "27d59eaee366e0b07614a3ec414aab9e019a148e",
+    "file": "src/EEG/model.py",
+    "local_file": "model/rformer_reference.py",
+    "sha256": "0779ca7daf10cd74ea0589c43ee587abdc36f50002501cff1c0a70acabb7945b",
+    "license": "MIT declaration in file header; unmodified"
+  }
+}
