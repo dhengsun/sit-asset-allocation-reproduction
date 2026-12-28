@@ -1,6 +1,6 @@
 # Signature-Informed Transformer (SIT) & 时序课程大作业
 
-代码仓库：https://github.com/dhengsun/sit-asset-allocation-reproduction
+本作业代码仓库：https://github.com/dhengsun/sit-asset-allocation-reproduction
 
 本项目基于 S&P 100 日频股票数据（30 / 40 / 50 资产池），在统一回测与组合优化口径下复现了论文 *Signature-Informed Transformer for Asset Allocation* 的全部实验，并实现了课程基础时序模型（ARIMA、SARIMA、MLP、CNN、LSTM、GRU）的横向对比。
 
