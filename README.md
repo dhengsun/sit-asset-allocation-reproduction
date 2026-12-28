@@ -1,5 +1,7 @@
 # Signature-Informed Transformer (SIT) & 时序课程大作业
 
+代码仓库：https://github.com/dhengsun/sit-asset-allocation-reproduction
+
 本项目基于 S&P 100 日频股票数据（30 / 40 / 50 资产池），在统一回测与组合优化口径下复现了论文 *Signature-Informed Transformer for Asset Allocation* 的全部实验，并实现了课程基础时序模型（ARIMA、SARIMA、MLP、CNN、LSTM、GRU）的横向对比。
 
 ## 目录结构
@@ -51,6 +53,24 @@
     ├── final_exp/                    # SIT、传统基线与 8 个前沿模型定稿表格与高清图
     └── course_exp/                   # 课程基础模型汇总与全量合并对比总表
 ```
+
+## 数据与实验环境
+
+### 数据获取
+
+出于仓库体积控制，原始数据 `full_dataset.csv` 不随本仓库提交。请先从原论文开源页面下载：
+
+- 下载地址：https://anonymous.4open.science/r/Signature-Informed-Transformer-For-Asset-Allocation-DB88/asset_data/full_dataset.csv
+- 放置路径：在项目根目录新建 `asset_data/` 文件夹，将文件保存为 `asset_data/full_dataset.csv` 后即可直接运行全部脚本。
+
+### 实验环境
+
+本项目全部实验在以下软硬件环境下完成：
+
+- GPU：`NVIDIA GeForce RTX 4090 (24 GB)`
+- Python：`3.12.16`
+- PyTorch：`2.11.0`（CUDA `12.8`）
+- 核心依赖：`numpy`、`pandas`、`scipy`、`scikit-learn`、`cvxpy`（`CLARABEL` 求解器）、`joblib`、`matplotlib`、`tqdm`
 
 ## 实验协议
 
@@ -118,3 +138,20 @@ bash runfile/3_run_baselines_and_ext.sh --task summarize
 2. **DFL 端到端优化显著缓解两阶段目标错配（Objective Mismatch）**：无论 8 个前沿预测骨干（16/16 全部提升）还是 4 个课程基础深度模型（11/12 提升、1 持平），从 MSE 两阶段切换至端到端 DFL 后夏普比率均大幅跃升、跨种子方差明显收敛。
 3. **路径签名先验带来额外结构增益**：即使所有基础与前沿骨干均切换至 DFL，表现仍低于 SIT；签名-注意力机制验证显示资产签名强度与入站注意力份额稳定正相关（两池均值均为 $r = 0.664$，正相关占比 100%）。
 4. **交易成本下保持稳健**：默认 Softmax 温度 $\tau = 1.3$ 下施加 10 bps 单边比例交易成本后，SIT 在 40/50 池的 Sharpe 仍达 `0.6043` / `0.7280`，高于各自无成本等权组合。
+
+## 引用
+
+本项目基于以下论文进行复现与对比实验：
+
+- **Signature-Informed Transformer for Asset Allocation**, Under review as a conference paper at ICLR 2026.
+  官方匿名代码库：https://anonymous.4open.science/r/Signature-Informed-Transformer-For-Asset-Allocation-DB88
+
+```bibtex
+@inproceedings{sit2026asset,
+  title     = {Signature-Informed Transformer for Asset Allocation},
+  author    = {Anonymous},
+  booktitle = {Under review at International Conference on Learning Representations (ICLR)},
+  year      = {2026},
+  url       = {https://anonymous.4open.science/r/Signature-Informed-Transformer-For-Asset-Allocation-DB88}
+}
+```
